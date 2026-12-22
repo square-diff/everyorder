@@ -1,0 +1,34 @@
+{
+  "name": "everyorder",
+  "version": "0.1.0",
+  "description": "Find race conditions between your app and PostgreSQL by running every order its statements can interleave",
+  "type": "module",
+  "bin": {
+    "everyorder": "bin/everyorder.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "postgresql",
+    "race-condition",
+    "concurrency",
+    "testing",
+    "isolation",
+    "transactions",
+    "deadlock"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/square-diff/everyorder.git"
+  }
+}
